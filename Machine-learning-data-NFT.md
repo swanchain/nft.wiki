@@ -9,4 +9,4 @@ Taker:
 * working on it
 * send to publisher
 
-* Sell on Opensea
+Sell on Opensea
